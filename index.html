@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+<link rel="stylesheet" type="text/css" href="style.css">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" >
+
+<script src="https://kit.fontawesome.com/39bfcb1dc2.js" crossorigin="anonymous"></script>
+</head>
+<body class="bg-secondary">
+	<script type="text/javascript" src="cdn/jquery-3.7.1.js"></script>
+<script type="text/javascript" src="cdn/jquery-3.7.1.min (1).js"></script>
+<script type="text/javascript" src="cdn/jquery-3.7.1.slim.js"></script>
+<script type="text/javascript" src="cdn/jquery-3.7.1.slim.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+
+<main>
+<section class="container-fluid">
+	<div class="row">
+		<div class="col-12">
+			<h1 style="text-align:center;color:skyblue;margin-top:20PX;">BILLING SOFTWAER</h1>
+		</div>
+
+	</div>
+	<div class="row">
+		<div class="col-3">
+			<label class="text-info">customer name</label>
+			<input type="text" name="" value="" class="w-100 form-control" id="name"></div>
+			<div class="col-1 pt-4"><button class="btn btn-info w-50" data-bs-toggle="modal"data-bs-target="#exampleModal" style="floatft;">+</button>
+		</div>
+		<div class="col-2">
+			<label class="text-info">customer mobaile no</label><br>
+			<input type="text" name="" value="" class="w-100 form-control" id="mobile">
+		</div>
+		<div class="col-2">
+			<label class="text-info">prev dues</label><br>
+			<input type="text" name="" value="" class="w-100 form-control" id="due">
+		</div>
+		<div class="col-2">
+			<label class="text-info">invoice no </label><br>
+			<input type="text" name="" value="" class="w-100 form-control" id="invno">
+		</div>
+		<div class="col-2">
+			<label class="text-info">invoice date </label><br>
+			<input type="date" name="" value="" class="w-100 form-control" id="invdate">
+		</div>
+	</div>
+</section>
+
+<section class="container-fluid mt-5">
+	<div class="row">
+<table class="w-100 table-bordered table-hover col-12 bg-warning">
+	<tableheader>
+		<tr>
+			<th class="col-2" >prod name</th>
+			<th class="col-2" >prod size</th>
+			<th class="col-2" >prod  Rate</th>
+			<th class="col-2" >qnty</th>
+			<th class="col-2" >tax</th>
+			<th class="col-2 " >prod total</th></tr>
+	</tableheader>
+	<tbody id="tbody">
+		<tr><td>
+   <input type="text" class="w-75 rounded m-2"></td>
+	<td><input type="text" class="w-75 rounded m-2"></td>
+	<td><input type="text" class="w-75 rounded m-2" id="prate"></td>
+	<td><input type="text" class="w-75 rounded m-2"id="pqnt"></td>
+	<td><input type="text" class="w-75 rounded m-2" id="ptax"></td>
+	<td><input type="text" class="w-75 rounded m-2 totalamtval " id="ptotal" readonly></td>
+	</tr>
+	</tbody>
+	<tr><td colspan="6"><button class="bg-danger m-2" id="append">Append Row</button></td></tr>
+	</table>
+</div>
+</section>
+     <div class="col-12 mt-5">
+			<div class="row">
+			<div class="col-2">
+				<label>total amount:</label>
+				<input type="text" name="" class="rounded w-75 m-2" id="totamt">
+			</div>
+			<div class="col-2">
+				<label>total dis(%):</label>
+				<input type="text" name="" class="rounded w-75 m-2" id="totdis">
+			</div>
+			<div class="col-2">
+				<label>Net amount:</label>
+				<input type="text" name="" class="rounded w-75 m-2" id="netamt" readonly>
+			</div>
+				<div class="col-2">
+				<label>paid amount:</label>
+				<input type="text" name="" class="rounded w-75 m-2" id="paidamt">
+			</div>
+				<div class="col-2">
+				<label>paid type:</label>
+				<input type="text" name="" class="rounded w-75 m-2">
+			</div>
+				<div class="col-2">
+				<label>due amount:</label>
+				<input type="text" name="" class="rounded w-75 m-2" id="dueamt" readonly>
+			</div>
+	</div>
+</div>
+
+<div class="modal" tabindex="-1" id="exampleModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Add New Customer</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="container-fluid">
+        	<div class="row">
+        		<div class="col-12">
+        			<label>customer name</label>
+        			<input type="text" name="" class="form-control" id="name1">
+        		</div>
+        		 <div class="col-12">
+        			<label>customer mobaile no</label>
+        			<input type="text" name="" class="form-control" id="mobile1">
+        		</div>
+        		<div class="col-12">
+        			<label>prev due </label>
+        			<input type="text" name="" class="form-control" id="due1">
+        		</div>
+        		<div class="col-12">
+        			<label>invoice no</label>
+        			<input type="text" name="" class="form-control" id="invno1">
+        		</div>
+        		<div class="col-12">
+        			<label>invoice date</label>
+        			<input type="date" name="" class="form-control" id="invdate1">
+        		</div>
+        	</div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary" id="save">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="text/javascript">
+	//get
+	$(document).ready(function() {
+	$('#save').click(function() {
+		var name=$('#name1').val();
+		var mobile=$('#mobile1').val();
+		var due=$('#due1').val();
+		var invno=$('#invno1').val();
+		var invdate=$('#invdate1').val();
+
+		//set
+		$('#name').val(name);
+		$('#mobile').val(mobile);
+		$('#due').val(due);
+		$('#invno').val(invno);
+		$('#invdate').val(invdate);
+
+		//empty
+		$('#name1').val(null);
+		$('#mobile1').val(null);
+		$('#due1').val(null);
+		$('#invno1').val(null);
+		$('#invdate1').val(null);
+
+		$('#exampleModal').modal('hide');
+})
+	$('#append').click(function(){
+		var rowcount=$('#tbody tr').length;
+		var prate="prate"+rowcount;
+		var pqnt="pqnt"+rowcount;
+		var ptax="ptax"+rowcount;
+		var ptotal="ptotal"+rowcount;
+
+	var data='<tr><td ><input type="text" class="w-75 rounded m-2 col-2"></td><td><input type="text" class="w-75 rounded m-2 col-2"></td>	<td><input type="text" class="w-75 rounded m-2 col-2" id="'+prate+'" onkeyup="call('+prate+','+pqnt+
+	','+ptax+','+ptotal+')"></td>	<td><input type="text" class="w-75 rounded m-2 col-2" id="'+pqnt+'" onkeyup="call('+prate+','+pqnt+
+	','+ptax+','+ptotal+')"></td>	<td><input type="text" class="w-75 rounded m-2 col-2" id="'+ptax+'" onkeyup="call('+prate+','+pqnt+
+	','+ptax+','+ptotal+')"></td>	<td><input type="text" class="w-75 rounded m-2 col-2 rearonly totalamtval" id="'+ptotal+'" rearonly></td></tr>';
+	$('#tbody').append(data);
+})  
+	$('#prate , #pqnt , #ptax').keyup(function(){
+		var prate=$('#prate').val();
+		var pqnt=$('#pqnt').val();
+		var ptax=$('#ptax').val();
+
+		var ptotamt=Number(prate)*Number(pqnt);
+		var ptaxtotal=Number(ptotamt)*Number(ptax)/100;
+		var ptotalfinal=Number(ptaxtotal)+Number(ptotamt);
+		$('#ptotal').val(ptotalfinal);
+		caltotal();
+	})
+
+
+
+	$('#totdis').keyup(function(){
+	var totdis1=$('#totamt').val();
+	var tot12=$('#totdis').val();
+	var disfor=Number(totdis1)*Number(tot12)/100;
+	var caldis=Number(totdis1)-Number(disfor);
+$('#netamt').val(caldis);
+
+	})
+
+	$('#paidamt').keyup(function(){
+		var net=$('#netamt').val();
+	var paid=$('#paidamt').val();
+	var actual=Number(net)-Number(paid);
+	$('#dueamt').val(actual);
+	})
+})
+	
+	function call(pratenn,pqntnn,ptaxnn,ptotnn) {
+		var pqntz=pqntnn.value;
+		var pratez=pratenn.value;
+		var ptaxz=ptaxnn.value;
+		var ptotamt=Number(pratez)*Number(pqntz);
+		var ptaxtotal=Number(ptotamt)*Number(ptaxz)/100;
+		var ptotalfinal=Number(ptaxtotal)+Number(ptotamt);
+	ptotnn.value=ptotalfinal;
+		caltotal();
+}
+function caltotal(){
+		var a=document.getElementsByClassName('totalamtval');
+		var sum=0;
+		for (var i=0;i<a.length;i++){
+			sum+=Number(a[i].value);  
+		}
+		$('#totamt').val(sum);
+	}
+</script>
+
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+</body>
+</html>
